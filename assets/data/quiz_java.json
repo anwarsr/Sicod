@@ -1,0 +1,602 @@
+[
+  {
+    "id": "quiz1",
+    "materiId": "bab1",
+    "title": "Kuis Bab 1: Pengenalan Java",
+    "description": "Uji pemahamanmu tentang dasar-dasar Java",
+    "passingScore": 70,
+    "timeLimit": 10,
+    "questions": [
+      {
+        "id": "q1_1",
+        "type": "multiple_choice",
+        "question": "Siapa yang mengembangkan bahasa pemrograman Java?",
+        "codeSnippet": null,
+        "options": ["Microsoft", "Sun Microsystems", "Apple", "Google"],
+        "correctAnswerIndex": 1,
+        "explanation": "Java dikembangkan oleh Sun Microsystems (sekarang Oracle) pada tahun 1995 oleh James Gosling.",
+        "points": 10
+      },
+      {
+        "id": "q1_2",
+        "type": "multiple_choice",
+        "question": "Apa motto dari bahasa pemrograman Java?",
+        "codeSnippet": null,
+        "options": [
+          "Code Once, Use Anywhere",
+          "Write Once, Run Anywhere",
+          "Build Once, Deploy Anywhere",
+          "Learn Once, Work Anywhere"
+        ],
+        "correctAnswerIndex": 1,
+        "explanation": "WORA (Write Once, Run Anywhere) adalah motto Java yang berarti program Java dapat berjalan di berbagai platform.",
+        "points": 10
+      },
+      {
+        "id": "q1_3",
+        "type": "multiple_choice",
+        "question": "Apa kepanjangan dari JVM?",
+        "codeSnippet": null,
+        "options": [
+          "Java Visual Machine",
+          "Java Virtual Memory",
+          "Java Virtual Machine",
+          "Java Version Manager"
+        ],
+        "correctAnswerIndex": 2,
+        "explanation": "JVM (Java Virtual Machine) adalah mesin virtual yang menjalankan bytecode Java.",
+        "points": 10
+      },
+      {
+        "id": "q1_4",
+        "type": "multiple_choice",
+        "question": "Method apa yang menjadi titik awal eksekusi program Java?",
+        "codeSnippet": null,
+        "options": ["start()", "run()", "init()", "main()"],
+        "correctAnswerIndex": 3,
+        "explanation": "Method main() adalah titik awal eksekusi program Java dengan signature: public static void main(String[] args)",
+        "points": 10
+      },
+      {
+        "id": "q1_5",
+        "type": "multiple_choice",
+        "question": "Ekstensi file source code Java adalah?",
+        "codeSnippet": null,
+        "options": [".class", ".jar", ".java", ".jav"],
+        "correctAnswerIndex": 2,
+        "explanation": "File source code Java menggunakan ekstensi .java, sedangkan .class adalah hasil kompilasi.",
+        "points": 10
+      },
+      {
+        "id": "q1_6",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "System.out.println(\"Hello\" + \" \" + \"World\");",
+        "options": ["Hello World", "HelloWorld", "\"Hello\" + \" \" + \"World\"", "Error"],
+        "correctAnswerIndex": 0,
+        "explanation": "Operator + digunakan untuk menggabungkan (concatenate) string di Java, menghasilkan 'Hello World'.",
+        "points": 10
+      },
+      {
+        "id": "q1_7",
+        "type": "multiple_choice",
+        "question": "Manakah yang BUKAN karakteristik Java?",
+        "codeSnippet": null,
+        "options": [
+          "Object-Oriented",
+          "Platform Dependent",
+          "Secure",
+          "Multithreaded"
+        ],
+        "correctAnswerIndex": 1,
+        "explanation": "Java adalah Platform Independent, bukan Platform Dependent. Program Java dapat berjalan di berbagai sistem operasi.",
+        "points": 10
+      },
+      {
+        "id": "q1_8",
+        "type": "multiple_choice",
+        "question": "Bagaimana cara menulis komentar satu baris di Java?",
+        "codeSnippet": null,
+        "options": ["/* komentar */", "// komentar", "# komentar", "-- komentar"],
+        "correctAnswerIndex": 1,
+        "explanation": "Di Java, // digunakan untuk komentar satu baris, sedangkan /* */ untuk komentar multi baris.",
+        "points": 10
+      },
+      {
+        "id": "q1_9",
+        "type": "true_false",
+        "question": "Java bersifat case-sensitive (huruf besar dan kecil dianggap berbeda).",
+        "codeSnippet": null,
+        "options": ["Benar", "Salah"],
+        "correctAnswerIndex": 0,
+        "explanation": "Java bersifat case-sensitive, artinya 'nama' dan 'Nama' dianggap sebagai dua variabel berbeda.",
+        "points": 10
+      },
+      {
+        "id": "q1_10",
+        "type": "multiple_choice",
+        "question": "Setiap statement di Java harus diakhiri dengan?",
+        "codeSnippet": null,
+        "options": ["Titik (.)", "Titik koma (;)", "Titik dua (:)", "Koma (,)"],
+        "correctAnswerIndex": 1,
+        "explanation": "Setiap statement di Java harus diakhiri dengan titik koma (;).",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "quiz2",
+    "materiId": "bab2",
+    "title": "Kuis Bab 2: Variabel & Tipe Data",
+    "description": "Uji pemahamanmu tentang variabel dan tipe data Java",
+    "passingScore": 70,
+    "timeLimit": 10,
+    "questions": [
+      {
+        "id": "q2_1",
+        "type": "multiple_choice",
+        "question": "Tipe data primitif untuk menyimpan bilangan bulat yang paling sering digunakan adalah?",
+        "codeSnippet": null,
+        "options": ["byte", "short", "int", "long"],
+        "correctAnswerIndex": 2,
+        "explanation": "int adalah tipe data bilangan bulat yang paling sering digunakan karena ukurannya cukup untuk kebanyakan kasus.",
+        "points": 10
+      },
+      {
+        "id": "q2_2",
+        "type": "multiple_choice",
+        "question": "Tipe data apa yang digunakan untuk menyimpan nilai true atau false?",
+        "codeSnippet": null,
+        "options": ["int", "String", "boolean", "char"],
+        "correctAnswerIndex": 2,
+        "explanation": "boolean adalah tipe data yang hanya bisa menyimpan nilai true atau false.",
+        "points": 10
+      },
+      {
+        "id": "q2_3",
+        "type": "multiple_choice",
+        "question": "Manakah deklarasi variabel yang BENAR?",
+        "codeSnippet": null,
+        "options": [
+          "int 1angka = 10;",
+          "int angka pertama = 10;",
+          "int angkaPertama = 10;",
+          "int class = 10;"
+        ],
+        "correctAnswerIndex": 2,
+        "explanation": "Nama variabel tidak boleh diawali angka, tidak boleh mengandung spasi, dan tidak boleh menggunakan kata kunci Java.",
+        "points": 10
+      },
+      {
+        "id": "q2_4",
+        "type": "multiple_choice",
+        "question": "Apa hasil dari kode berikut?",
+        "codeSnippet": "double nilai = 3.14;\nSystem.out.println((int)nilai);",
+        "options": ["3.14", "3", "4", "Error"],
+        "correctAnswerIndex": 1,
+        "explanation": "Type casting (int) akan memotong bagian desimal, sehingga 3.14 menjadi 3.",
+        "points": 10
+      },
+      {
+        "id": "q2_5",
+        "type": "multiple_choice",
+        "question": "Tipe data char menggunakan tanda kutip?",
+        "codeSnippet": null,
+        "options": [
+          "Kutip tunggal (')",
+          "Kutip ganda (\")",
+          "Keduanya bisa",
+          "Tidak perlu kutip"
+        ],
+        "correctAnswerIndex": 0,
+        "explanation": "char menggunakan kutip tunggal ('), sedangkan String menggunakan kutip ganda (\").",
+        "points": 10
+      },
+      {
+        "id": "q2_6",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "String nama = \"Java\";\nSystem.out.println(nama.length());",
+        "options": ["Java", "4", "5", "Error"],
+        "correctAnswerIndex": 1,
+        "explanation": "Method length() mengembalikan jumlah karakter dalam String. 'Java' memiliki 4 karakter.",
+        "points": 10
+      },
+      {
+        "id": "q2_7",
+        "type": "multiple_choice",
+        "question": "Untuk bilangan desimal dengan presisi tinggi, sebaiknya menggunakan?",
+        "codeSnippet": null,
+        "options": ["int", "float", "double", "long"],
+        "correctAnswerIndex": 2,
+        "explanation": "double memiliki presisi 15 digit, lebih tinggi dari float yang hanya 6-7 digit.",
+        "points": 10
+      },
+      {
+        "id": "q2_8",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "String a = \"Hello\";\nString b = \"Hello\";\nSystem.out.println(a.equals(b));",
+        "options": ["true", "false", "Hello", "Error"],
+        "correctAnswerIndex": 0,
+        "explanation": "Method equals() membandingkan isi String. Karena keduanya 'Hello', hasilnya true.",
+        "points": 10
+      },
+      {
+        "id": "q2_9",
+        "type": "multiple_choice",
+        "question": "Nilai default variabel int yang belum diinisialisasi dalam class adalah?",
+        "codeSnippet": null,
+        "options": ["null", "0", "-1", "Error"],
+        "correctAnswerIndex": 1,
+        "explanation": "Variabel instance int yang tidak diinisialisasi akan memiliki nilai default 0.",
+        "points": 10
+      },
+      {
+        "id": "q2_10",
+        "type": "multiple_choice",
+        "question": "Manakah yang merupakan tipe data referensi?",
+        "codeSnippet": null,
+        "options": ["int", "boolean", "String", "double"],
+        "correctAnswerIndex": 2,
+        "explanation": "String adalah tipe data referensi karena merujuk ke objek. int, boolean, dan double adalah tipe primitif.",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "quiz3",
+    "materiId": "bab3",
+    "title": "Kuis Bab 3: Operator",
+    "description": "Uji pemahamanmu tentang operator di Java",
+    "passingScore": 70,
+    "timeLimit": 10,
+    "questions": [
+      {
+        "id": "q3_1",
+        "type": "multiple_choice",
+        "question": "Apa hasil dari 10 % 3?",
+        "codeSnippet": null,
+        "options": ["3", "1", "3.33", "0"],
+        "correctAnswerIndex": 1,
+        "explanation": "Operator % (modulus) mengembalikan sisa pembagian. 10 / 3 = 3 sisa 1.",
+        "points": 10
+      },
+      {
+        "id": "q3_2",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "int x = 5;\nSystem.out.println(x++);",
+        "options": ["5", "6", "4", "Error"],
+        "correctAnswerIndex": 0,
+        "explanation": "x++ adalah post-increment: nilai dicetak dulu (5), baru kemudian x ditambah 1.",
+        "points": 10
+      },
+      {
+        "id": "q3_3",
+        "type": "multiple_choice",
+        "question": "Apa hasil dari true && false?",
+        "codeSnippet": null,
+        "options": ["true", "false", "error", "null"],
+        "correctAnswerIndex": 1,
+        "explanation": "Operator AND (&&) menghasilkan true hanya jika KEDUA operand true. true && false = false.",
+        "points": 10
+      },
+      {
+        "id": "q3_4",
+        "type": "multiple_choice",
+        "question": "Apa hasil dari true || false?",
+        "codeSnippet": null,
+        "options": ["true", "false", "error", "null"],
+        "correctAnswerIndex": 0,
+        "explanation": "Operator OR (||) menghasilkan true jika SALAH SATU operand true. true || false = true.",
+        "points": 10
+      },
+      {
+        "id": "q3_5",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "int a = 10;\nint b = 3;\nSystem.out.println(a / b);",
+        "options": ["3.33", "3", "3.0", "4"],
+        "correctAnswerIndex": 1,
+        "explanation": "Pembagian dua bilangan bulat (int) menghasilkan bilangan bulat. 10 / 3 = 3 (bukan 3.33).",
+        "points": 10
+      },
+      {
+        "id": "q3_6",
+        "type": "multiple_choice",
+        "question": "Operator mana yang digunakan untuk membandingkan kesamaan dua nilai?",
+        "codeSnippet": null,
+        "options": ["=", "==", "===", "!="],
+        "correctAnswerIndex": 1,
+        "explanation": "== digunakan untuk perbandingan kesamaan, sedangkan = untuk assignment.",
+        "points": 10
+      },
+      {
+        "id": "q3_7",
+        "type": "multiple_choice",
+        "question": "Apa hasil dari !true?",
+        "codeSnippet": null,
+        "options": ["true", "false", "!true", "Error"],
+        "correctAnswerIndex": 1,
+        "explanation": "Operator NOT (!) membalik nilai boolean. !true = false.",
+        "points": 10
+      },
+      {
+        "id": "q3_8",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "int x = 5;\nSystem.out.println(++x);",
+        "options": ["5", "6", "4", "Error"],
+        "correctAnswerIndex": 1,
+        "explanation": "++x adalah pre-increment: x ditambah dulu menjadi 6, baru kemudian dicetak.",
+        "points": 10
+      },
+      {
+        "id": "q3_9",
+        "type": "multiple_choice",
+        "question": "Apa hasil dari (5 > 3) && (2 < 1)?",
+        "codeSnippet": null,
+        "options": ["true", "false", "5", "Error"],
+        "correctAnswerIndex": 1,
+        "explanation": "(5 > 3) = true, (2 < 1) = false. true && false = false.",
+        "points": 10
+      },
+      {
+        "id": "q3_10",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "int a = 5;\na += 3;\nSystem.out.println(a);",
+        "options": ["5", "3", "8", "53"],
+        "correctAnswerIndex": 2,
+        "explanation": "a += 3 sama dengan a = a + 3. Jadi a = 5 + 3 = 8.",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "quiz4",
+    "materiId": "bab4",
+    "title": "Kuis Bab 4: Percabangan",
+    "description": "Uji pemahamanmu tentang if-else dan switch-case",
+    "passingScore": 70,
+    "timeLimit": 10,
+    "questions": [
+      {
+        "id": "q4_1",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "int x = 10;\nif (x > 5) {\n    System.out.println(\"A\");\n} else {\n    System.out.println(\"B\");\n}",
+        "options": ["A", "B", "AB", "Error"],
+        "correctAnswerIndex": 0,
+        "explanation": "Karena x = 10 > 5 (true), maka blok if dijalankan dan mencetak 'A'.",
+        "points": 10
+      },
+      {
+        "id": "q4_2",
+        "type": "multiple_choice",
+        "question": "Apa yang terjadi jika tidak ada break dalam switch?",
+        "codeSnippet": null,
+        "options": [
+          "Error kompilasi",
+          "Program berhenti",
+          "Fall-through ke case berikutnya",
+          "Tidak ada efek"
+        ],
+        "correctAnswerIndex": 2,
+        "explanation": "Tanpa break, eksekusi akan 'fall-through' dan melanjutkan ke case berikutnya.",
+        "points": 10
+      },
+      {
+        "id": "q4_3",
+        "type": "multiple_choice",
+        "question": "Kapan blok default dalam switch dijalankan?",
+        "codeSnippet": null,
+        "options": [
+          "Selalu dijalankan",
+          "Tidak pernah dijalankan",
+          "Jika tidak ada case yang cocok",
+          "Jika semua case cocok"
+        ],
+        "correctAnswerIndex": 2,
+        "explanation": "Blok default dijalankan ketika tidak ada case yang cocok dengan nilai yang dievaluasi.",
+        "points": 10
+      },
+      {
+        "id": "q4_4",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "int nilai = 75;\nif (nilai >= 80) {\n    System.out.println(\"A\");\n} else if (nilai >= 70) {\n    System.out.println(\"B\");\n} else {\n    System.out.println(\"C\");\n}",
+        "options": ["A", "B", "C", "AB"],
+        "correctAnswerIndex": 1,
+        "explanation": "nilai = 75 tidak >= 80 (false), tapi >= 70 (true), jadi mencetak 'B'.",
+        "points": 10
+      },
+      {
+        "id": "q4_5",
+        "type": "multiple_choice",
+        "question": "Manakah yang BUKAN tipe data valid untuk switch?",
+        "codeSnippet": null,
+        "options": ["int", "char", "String", "double"],
+        "correctAnswerIndex": 3,
+        "explanation": "Switch tidak mendukung tipe data floating-point seperti double dan float.",
+        "points": 10
+      },
+      {
+        "id": "q4_6",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "int x = 5;\nif (x = 10) {\n    System.out.println(\"A\");\n}",
+        "options": ["A", "Tidak ada output", "Error kompilasi", "10"],
+        "correctAnswerIndex": 2,
+        "explanation": "x = 10 adalah assignment, bukan perbandingan. Di Java, kondisi if harus boolean, sehingga terjadi error.",
+        "points": 10
+      },
+      {
+        "id": "q4_7",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "int n = 2;\nswitch(n) {\n    case 1: System.out.print(\"A\");\n    case 2: System.out.print(\"B\");\n    case 3: System.out.print(\"C\");\n}",
+        "options": ["B", "BC", "ABC", "Error"],
+        "correctAnswerIndex": 1,
+        "explanation": "Tanpa break, setelah case 2 cocok, eksekusi fall-through ke case 3. Output: BC.",
+        "points": 10
+      },
+      {
+        "id": "q4_8",
+        "type": "true_false",
+        "question": "Statement else if dapat digunakan tanpa else di akhir.",
+        "codeSnippet": null,
+        "options": ["Benar", "Salah"],
+        "correctAnswerIndex": 0,
+        "explanation": "else di akhir adalah opsional. Program tetap valid tanpa else.",
+        "points": 10
+      },
+      {
+        "id": "q4_9",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "boolean status = true;\nif (!status) {\n    System.out.println(\"A\");\n} else {\n    System.out.println(\"B\");\n}",
+        "options": ["A", "B", "AB", "Error"],
+        "correctAnswerIndex": 1,
+        "explanation": "!status = !true = false, sehingga blok else dijalankan dan mencetak 'B'.",
+        "points": 10
+      },
+      {
+        "id": "q4_10",
+        "type": "multiple_choice",
+        "question": "Manakah penulisan yang benar untuk kondisi 'x lebih besar dari 5 DAN kurang dari 10'?",
+        "codeSnippet": null,
+        "options": [
+          "if (5 < x < 10)",
+          "if (x > 5 && x < 10)",
+          "if (x > 5 AND x < 10)",
+          "if (x > 5 & x < 10)"
+        ],
+        "correctAnswerIndex": 1,
+        "explanation": "Di Java, gunakan && untuk operator logika AND. Kondisi harus ditulis terpisah.",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "quiz5",
+    "materiId": "bab5",
+    "title": "Kuis Bab 5: Perulangan",
+    "description": "Uji pemahamanmu tentang for, while, dan do-while",
+    "passingScore": 70,
+    "timeLimit": 10,
+    "questions": [
+      {
+        "id": "q5_1",
+        "type": "multiple_choice",
+        "question": "Berapa kali perulangan berikut dijalankan?",
+        "codeSnippet": "for (int i = 0; i < 5; i++) {\n    System.out.println(i);\n}",
+        "options": ["4 kali", "5 kali", "6 kali", "Error"],
+        "correctAnswerIndex": 1,
+        "explanation": "i dimulai dari 0, berjalan selama i < 5 (0,1,2,3,4), total 5 iterasi.",
+        "points": 10
+      },
+      {
+        "id": "q5_2",
+        "type": "multiple_choice",
+        "question": "Apa perbedaan while dan do-while?",
+        "codeSnippet": null,
+        "options": [
+          "Tidak ada perbedaan",
+          "do-while minimal dijalankan sekali",
+          "while minimal dijalankan sekali",
+          "do-while tidak bisa menggunakan counter"
+        ],
+        "correctAnswerIndex": 1,
+        "explanation": "do-while mengecek kondisi setelah eksekusi, sehingga minimal dijalankan sekali.",
+        "points": 10
+      },
+      {
+        "id": "q5_3",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "int i = 10;\nwhile (i < 5) {\n    System.out.println(i);\n    i++;\n}",
+        "options": ["10", "Tidak ada output", "5", "Error"],
+        "correctAnswerIndex": 1,
+        "explanation": "Kondisi i < 5 sudah false di awal (10 < 5 = false), sehingga loop tidak pernah dijalankan.",
+        "points": 10
+      },
+      {
+        "id": "q5_4",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "int i = 10;\ndo {\n    System.out.println(i);\n    i++;\n} while (i < 5);",
+        "options": ["10", "Tidak ada output", "5", "Error"],
+        "correctAnswerIndex": 0,
+        "explanation": "do-while menjalankan blok dulu, baru cek kondisi. Sehingga mencetak 10 sekali.",
+        "points": 10
+      },
+      {
+        "id": "q5_5",
+        "type": "multiple_choice",
+        "question": "Keyword apa yang digunakan untuk keluar dari loop?",
+        "codeSnippet": null,
+        "options": ["exit", "stop", "break", "end"],
+        "correctAnswerIndex": 2,
+        "explanation": "break digunakan untuk keluar dari loop atau switch.",
+        "points": 10
+      },
+      {
+        "id": "q5_6",
+        "type": "multiple_choice",
+        "question": "Keyword apa yang digunakan untuk melewati iterasi saat ini dan lanjut ke iterasi berikutnya?",
+        "codeSnippet": null,
+        "options": ["skip", "next", "continue", "pass"],
+        "correctAnswerIndex": 2,
+        "explanation": "continue melewati sisa kode dalam iterasi saat ini dan lanjut ke iterasi berikutnya.",
+        "points": 10
+      },
+      {
+        "id": "q5_7",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "for (int i = 1; i <= 3; i++) {\n    for (int j = 1; j <= 2; j++) {\n        System.out.print(\"*\");\n    }\n}",
+        "options": ["***", "******", "**", "Error"],
+        "correctAnswerIndex": 1,
+        "explanation": "Loop luar 3 kali, loop dalam 2 kali = 3 x 2 = 6 bintang.",
+        "points": 10
+      },
+      {
+        "id": "q5_8",
+        "type": "multiple_choice",
+        "question": "Apa yang terjadi jika kondisi loop selalu true?",
+        "codeSnippet": null,
+        "options": [
+          "Error kompilasi",
+          "Infinite loop",
+          "Loop tidak dijalankan",
+          "Error runtime"
+        ],
+        "correctAnswerIndex": 1,
+        "explanation": "Jika kondisi selalu true, loop akan terus berjalan tanpa henti (infinite loop).",
+        "points": 10
+      },
+      {
+        "id": "q5_9",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "for (int i = 0; i < 5; i++) {\n    if (i == 3) break;\n    System.out.print(i);\n}",
+        "options": ["012", "0123", "01234", "012345"],
+        "correctAnswerIndex": 0,
+        "explanation": "Loop berhenti saat i == 3 karena break, sehingga hanya mencetak 0, 1, 2.",
+        "points": 10
+      },
+      {
+        "id": "q5_10",
+        "type": "multiple_choice",
+        "question": "Apa output dari kode berikut?",
+        "codeSnippet": "for (int i = 0; i < 5; i++) {\n    if (i == 3) continue;\n    System.out.print(i);\n}",
+        "options": ["0124", "01234", "012", "0123"],
+        "correctAnswerIndex": 0,
+        "explanation": "continue melewati iterasi saat i == 3, sehingga mencetak 0, 1, 2, 4 (tanpa 3).",
+        "points": 10
+      }
+    ]
+  }
+]

@@ -1,0 +1,771 @@
+[
+  {
+    "id": "bab1",
+    "title": "Pengenalan Java",
+    "description": "Sejarah, instalasi, dan program pertama",
+    "order": 1,
+    "iconName": "rocket_launch",
+    "subMateris": [
+      {
+        "id": "bab1_sub1",
+        "title": "Apa itu Java?",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Java adalah bahasa pemrograman yang dikembangkan oleh Sun Microsystems (sekarang Oracle) pada tahun 1995 oleh James Gosling. Java dirancang untuk menjadi bahasa yang sederhana, berorientasi objek, dan platform-independen."
+          },
+          {
+            "type": "note",
+            "content": "Motto Java: \"Write Once, Run Anywhere\" (WORA) - Tulis sekali, jalankan di mana saja!"
+          },
+          {
+            "type": "text",
+            "content": "Karakteristik utama Java:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Platform Independent - Program Java dapat berjalan di berbagai sistem operasi",
+              "Object-Oriented - Berbasis konsep objek dan class",
+              "Secure - Memiliki fitur keamanan bawaan",
+              "Robust - Penanganan error yang baik",
+              "Multithreaded - Mendukung eksekusi paralel"
+            ]
+          },
+          {
+            "type": "text",
+            "content": "Java banyak digunakan untuk membuat aplikasi Desktop, Mobile (Android), Web Backend, dan Enterprise."
+          }
+        ],
+        "codeExample": "// Program Java sederhana\npublic class HelloWorld {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n        System.out.println(\"Selamat belajar Java!\");\n    }\n}",
+        "codeExplanation": "Program di atas akan menampilkan teks 'Hello, World!' dan 'Selamat belajar Java!' ke layar."
+      },
+      {
+        "id": "bab1_sub2",
+        "title": "Struktur Program Java",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Setiap program Java memiliki struktur dasar yang harus dipahami:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Package Declaration (opsional) - Menentukan paket/folder program",
+              "Import Statements (opsional) - Mengimpor class dari paket lain",
+              "Class Declaration - Mendefinisikan class",
+              "Main Method - Titik awal eksekusi program"
+            ]
+          },
+          {
+            "type": "warning",
+            "content": "Nama file Java harus sama dengan nama class public dan menggunakan ekstensi .java"
+          },
+          {
+            "type": "text",
+            "content": "Aturan penulisan kode Java:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Setiap statement diakhiri dengan titik koma (;)",
+              "Kode ditulis dalam blok yang dibatasi kurung kurawal {}",
+              "Java bersifat case-sensitive (huruf besar dan kecil berbeda)",
+              "Komentar menggunakan // untuk satu baris atau /* */ untuk banyak baris"
+            ]
+          }
+        ],
+        "codeExample": "// Contoh struktur lengkap program Java\npackage com.sicod.belajar;  // Package declaration\n\nimport java.util.Scanner;    // Import statement\n\npublic class ContohStruktur {\n    // Class declaration\n    \n    public static void main(String[] args) {\n        // Main method - program dimulai dari sini\n        \n        String pesan = \"Belajar Java di Sicod!\";\n        System.out.println(pesan);\n    }\n}",
+        "codeExplanation": "Package menentukan lokasi file, import untuk menggunakan class lain, dan main() adalah titik awal program."
+      }
+    ]
+  },
+  {
+    "id": "bab2",
+    "title": "Variabel & Tipe Data",
+    "description": "Tipe data primitif dan referensi",
+    "order": 2,
+    "iconName": "data_object",
+    "subMateris": [
+      {
+        "id": "bab2_sub1",
+        "title": "Pengertian Variabel",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Variabel adalah tempat untuk menyimpan data dalam program. Setiap variabel memiliki nama, tipe data, dan nilai."
+          },
+          {
+            "type": "text",
+            "content": "Aturan penamaan variabel di Java:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Dimulai dengan huruf, underscore (_), atau dollar ($)",
+              "Tidak boleh menggunakan kata kunci Java (int, class, dll)",
+              "Tidak boleh mengandung spasi",
+              "Bersifat case-sensitive (nama dan Nama berbeda)",
+              "Gunakan camelCase untuk nama variabel (contoh: nilaiSiswa)"
+            ]
+          },
+          {
+            "type": "note",
+            "content": "Tips: Gunakan nama variabel yang deskriptif agar kode mudah dibaca!"
+          }
+        ],
+        "codeExample": "public class ContohVariabel {\n    public static void main(String[] args) {\n        // Deklarasi variabel\n        String namaSiswa;\n        int umur;\n        \n        // Inisialisasi nilai\n        namaSiswa = \"Budi\";\n        umur = 17;\n        \n        // Deklarasi + inisialisasi sekaligus\n        double nilaiRataRata = 85.5;\n        \n        System.out.println(\"Nama: \" + namaSiswa);\n        System.out.println(\"Umur: \" + umur);\n        System.out.println(\"Nilai: \" + nilaiRataRata);\n    }\n}",
+        "codeExplanation": "Variabel bisa dideklarasikan dulu lalu diisi nilainya, atau langsung dideklarasikan dan diinisialisasi."
+      },
+      {
+        "id": "bab2_sub2",
+        "title": "Tipe Data Primitif",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Java memiliki 8 tipe data primitif yang digunakan untuk menyimpan nilai dasar:"
+          },
+          {
+            "type": "text",
+            "content": "Tipe Data untuk Bilangan Bulat:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "byte - Ukuran 1 byte, range: -128 sampai 127",
+              "short - Ukuran 2 byte, range: -32,768 sampai 32,767",
+              "int - Ukuran 4 byte, paling sering digunakan",
+              "long - Ukuran 8 byte, untuk bilangan sangat besar"
+            ]
+          },
+          {
+            "type": "text",
+            "content": "Tipe Data untuk Bilangan Desimal:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "float - Ukuran 4 byte, presisi 6-7 digit",
+              "double - Ukuran 8 byte, presisi 15 digit (default)"
+            ]
+          },
+          {
+            "type": "text",
+            "content": "Tipe Data Lainnya:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "char - Menyimpan satu karakter",
+              "boolean - Menyimpan nilai true atau false"
+            ]
+          }
+        ],
+        "codeExample": "public class TipeDataPrimitif {\n    public static void main(String[] args) {\n        // Tipe data bilangan bulat\n        byte usia = 17;\n        short tahun = 2024;\n        int populasi = 270000000;\n        long pendudukDunia = 8000000000L;\n        \n        // Tipe data bilangan desimal\n        float tinggi = 170.5f;\n        double berat = 65.75;\n        \n        // Tipe data karakter dan boolean\n        char nilai = 'A';\n        boolean lulus = true;\n        \n        System.out.println(\"Usia: \" + usia);\n        System.out.println(\"Tinggi: \" + tinggi + \" cm\");\n        System.out.println(\"Nilai: \" + nilai);\n        System.out.println(\"Lulus: \" + lulus);\n    }\n}",
+        "codeExplanation": "Perhatikan penggunaan L untuk long dan f untuk float. Karakter menggunakan tanda kutip tunggal."
+      },
+      {
+        "id": "bab2_sub3",
+        "title": "Tipe Data Referensi",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Tipe data referensi adalah tipe data yang merujuk ke objek. Tipe referensi yang paling sering digunakan adalah String."
+          },
+          {
+            "type": "text",
+            "content": "String digunakan untuk menyimpan teks atau kumpulan karakter. String diapit oleh tanda kutip ganda (\")."
+          },
+          {
+            "type": "note",
+            "content": "Perbedaan: Tipe primitif menyimpan nilai langsung, sedangkan tipe referensi menyimpan alamat memori objek."
+          },
+          {
+            "type": "text",
+            "content": "Operasi umum pada String:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Concatenation (+) - Menggabungkan string",
+              "length() - Mendapatkan panjang string",
+              "toUpperCase() - Mengubah ke huruf besar",
+              "toLowerCase() - Mengubah ke huruf kecil",
+              "equals() - Membandingkan string"
+            ]
+          }
+        ],
+        "codeExample": "public class TipeDataString {\n    public static void main(String[] args) {\n        String nama = \"Budi\";\n        String sekolah = \"SMK Negeri 1\";\n        \n        // Concatenation (penggabungan)\n        String biodata = nama + \" dari \" + sekolah;\n        System.out.println(biodata);\n        \n        // Method String\n        System.out.println(\"Panjang nama: \" + nama.length());\n        System.out.println(\"Huruf besar: \" + nama.toUpperCase());\n        System.out.println(\"Huruf kecil: \" + nama.toLowerCase());\n        \n        // Perbandingan String\n        String nama2 = \"Budi\";\n        System.out.println(\"Sama? \" + nama.equals(nama2));\n    }\n}",
+        "codeExplanation": "String memiliki banyak method bawaan yang memudahkan manipulasi teks."
+      }
+    ]
+  },
+  {
+    "id": "bab3",
+    "title": "Operator",
+    "description": "Aritmatika, perbandingan, logika",
+    "order": 3,
+    "iconName": "calculate",
+    "subMateris": [
+      {
+        "id": "bab3_sub1",
+        "title": "Operator Aritmatika",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Operator aritmatika digunakan untuk melakukan operasi matematika pada variabel dan nilai."
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "+ (Penjumlahan) - Menjumlahkan dua nilai",
+              "- (Pengurangan) - Mengurangi satu nilai dari nilai lain",
+              "* (Perkalian) - Mengalikan dua nilai",
+              "/ (Pembagian) - Membagi satu nilai dengan nilai lain",
+              "% (Modulus) - Mengembalikan sisa pembagian",
+              "++ (Increment) - Menambah nilai 1",
+              "-- (Decrement) - Mengurangi nilai 1"
+            ]
+          },
+          {
+            "type": "warning",
+            "content": "Hati-hati dengan pembagian bilangan bulat! 5/2 menghasilkan 2, bukan 2.5"
+          }
+        ],
+        "codeExample": "public class OperatorAritmatika {\n    public static void main(String[] args) {\n        int a = 10;\n        int b = 3;\n        \n        System.out.println(\"a + b = \" + (a + b));  // 13\n        System.out.println(\"a - b = \" + (a - b));  // 7\n        System.out.println(\"a * b = \" + (a * b));  // 30\n        System.out.println(\"a / b = \" + (a / b));  // 3\n        System.out.println(\"a % b = \" + (a % b));  // 1\n        \n        // Increment dan Decrement\n        int x = 5;\n        System.out.println(\"x++ = \" + x++);  // 5 (print dulu, tambah kemudian)\n        System.out.println(\"x = \" + x);       // 6\n        System.out.println(\"++x = \" + ++x);  // 7 (tambah dulu, print kemudian)\n    }\n}",
+        "codeExplanation": "Perhatikan perbedaan x++ dan ++x. Posisi operator mempengaruhi kapan nilai ditambahkan."
+      },
+      {
+        "id": "bab3_sub2",
+        "title": "Operator Perbandingan",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Operator perbandingan digunakan untuk membandingkan dua nilai. Hasilnya selalu boolean (true atau false)."
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "== (Sama dengan) - Memeriksa apakah dua nilai sama",
+              "!= (Tidak sama) - Memeriksa apakah dua nilai tidak sama",
+              "> (Lebih besar) - Memeriksa apakah nilai kiri lebih besar",
+              "< (Lebih kecil) - Memeriksa apakah nilai kiri lebih kecil",
+              ">= (Lebih besar atau sama)",
+              "<= (Lebih kecil atau sama)"
+            ]
+          },
+          {
+            "type": "note",
+            "content": "Untuk membandingkan String, gunakan method equals() bukan =="
+          }
+        ],
+        "codeExample": "public class OperatorPerbandingan {\n    public static void main(String[] args) {\n        int nilai = 75;\n        int kkm = 70;\n        \n        System.out.println(\"nilai == kkm: \" + (nilai == kkm));  // false\n        System.out.println(\"nilai != kkm: \" + (nilai != kkm));  // true\n        System.out.println(\"nilai > kkm: \" + (nilai > kkm));    // true\n        System.out.println(\"nilai < kkm: \" + (nilai < kkm));    // false\n        System.out.println(\"nilai >= kkm: \" + (nilai >= kkm));  // true\n        System.out.println(\"nilai <= kkm: \" + (nilai <= kkm));  // false\n        \n        // Perbandingan String\n        String a = \"Java\";\n        String b = \"Java\";\n        System.out.println(\"String sama: \" + a.equals(b));  // true\n    }\n}",
+        "codeExplanation": "Hasil operator perbandingan selalu true atau false, sering digunakan dalam kondisi if."
+      },
+      {
+        "id": "bab3_sub3",
+        "title": "Operator Logika",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Operator logika digunakan untuk menggabungkan kondisi boolean."
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "&& (AND) - true jika KEDUA kondisi true",
+              "|| (OR) - true jika SALAH SATU kondisi true",
+              "! (NOT) - Membalik nilai boolean"
+            ]
+          },
+          {
+            "type": "text",
+            "content": "Tabel kebenaran AND (&&): true && true = true, lainnya false"
+          },
+          {
+            "type": "text",
+            "content": "Tabel kebenaran OR (||): false || false = false, lainnya true"
+          }
+        ],
+        "codeExample": "public class OperatorLogika {\n    public static void main(String[] args) {\n        int nilai = 85;\n        int kehadiran = 90;\n        \n        boolean nilaiCukup = nilai >= 70;\n        boolean hadir Cukup = kehadiran >= 80;\n        \n        // AND - kedua kondisi harus true\n        boolean lulus = nilaiCukup && hadirCukup;\n        System.out.println(\"Lulus (AND): \" + lulus);  // true\n        \n        // OR - salah satu kondisi true\n        boolean dapatBonus = nilai >= 90 || kehadiran == 100;\n        System.out.println(\"Dapat Bonus (OR): \" + dapatBonus);  // false\n        \n        // NOT - membalik nilai\n        boolean tidakLulus = !lulus;\n        System.out.println(\"Tidak Lulus (NOT): \" + tidakLulus);  // false\n    }\n}",
+        "codeExplanation": "Operator logika sangat berguna untuk membuat kondisi kompleks dalam program."
+      }
+    ]
+  },
+  {
+    "id": "bab4",
+    "title": "Percabangan",
+    "description": "If-else, switch-case",
+    "order": 4,
+    "iconName": "call_split",
+    "subMateris": [
+      {
+        "id": "bab4_sub1",
+        "title": "Statement If",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Statement if digunakan untuk menjalankan blok kode tertentu jika kondisi bernilai true."
+          },
+          {
+            "type": "text",
+            "content": "Struktur dasar if:"
+          },
+          {
+            "type": "code",
+            "content": "if (kondisi) {\n    // kode yang dijalankan jika kondisi true\n}",
+            "language": "java"
+          },
+          {
+            "type": "note",
+            "content": "Kondisi dalam if harus menghasilkan nilai boolean (true/false)"
+          }
+        ],
+        "codeExample": "public class StatementIf {\n    public static void main(String[] args) {\n        int nilai = 85;\n        \n        // If sederhana\n        if (nilai >= 70) {\n            System.out.println(\"Selamat! Kamu LULUS\");\n        }\n        \n        // If dengan kondisi gabungan\n        int kehadiran = 90;\n        if (nilai >= 70 && kehadiran >= 80) {\n            System.out.println(\"Kamu memenuhi syarat kelulusan\");\n        }\n    }\n}",
+        "codeExplanation": "Blok kode dalam if hanya dijalankan jika kondisi bernilai true."
+      },
+      {
+        "id": "bab4_sub2",
+        "title": "Statement If-Else",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Statement if-else menyediakan alternatif kode yang dijalankan jika kondisi bernilai false."
+          },
+          {
+            "type": "text",
+            "content": "Struktur if-else:"
+          },
+          {
+            "type": "code",
+            "content": "if (kondisi) {\n    // kode jika true\n} else {\n    // kode jika false\n}",
+            "language": "java"
+          },
+          {
+            "type": "text",
+            "content": "If-else if-else digunakan untuk beberapa kondisi:"
+          }
+        ],
+        "codeExample": "public class StatementIfElse {\n    public static void main(String[] args) {\n        int nilai = 75;\n        \n        // If-else sederhana\n        if (nilai >= 70) {\n            System.out.println(\"LULUS\");\n        } else {\n            System.out.println(\"TIDAK LULUS\");\n        }\n        \n        // If-else if-else (bertingkat)\n        if (nilai >= 90) {\n            System.out.println(\"Nilai: A\");\n        } else if (nilai >= 80) {\n            System.out.println(\"Nilai: B\");\n        } else if (nilai >= 70) {\n            System.out.println(\"Nilai: C\");\n        } else if (nilai >= 60) {\n            System.out.println(\"Nilai: D\");\n        } else {\n            System.out.println(\"Nilai: E\");\n        }\n    }\n}",
+        "codeExplanation": "Program akan mengecek kondisi dari atas ke bawah dan menjalankan blok pertama yang kondisinya true."
+      },
+      {
+        "id": "bab4_sub3",
+        "title": "Statement Switch-Case",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Switch-case digunakan ketika ada banyak kondisi yang dibandingkan dengan satu nilai."
+          },
+          {
+            "type": "warning",
+            "content": "Jangan lupa menambahkan 'break' setelah setiap case untuk menghentikan eksekusi!"
+          },
+          {
+            "type": "text",
+            "content": "Switch cocok digunakan untuk:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Membandingkan nilai dengan banyak kemungkinan",
+              "Membuat menu pilihan",
+              "Konversi nilai (misal: angka ke hari)"
+            ]
+          }
+        ],
+        "codeExample": "public class StatementSwitch {\n    public static void main(String[] args) {\n        int hari = 3;\n        String namaHari;\n        \n        switch (hari) {\n            case 1:\n                namaHari = \"Senin\";\n                break;\n            case 2:\n                namaHari = \"Selasa\";\n                break;\n            case 3:\n                namaHari = \"Rabu\";\n                break;\n            case 4:\n                namaHari = \"Kamis\";\n                break;\n            case 5:\n                namaHari = \"Jumat\";\n                break;\n            case 6:\n                namaHari = \"Sabtu\";\n                break;\n            case 7:\n                namaHari = \"Minggu\";\n                break;\n            default:\n                namaHari = \"Hari tidak valid\";\n        }\n        \n        System.out.println(\"Hari ke-\" + hari + \" adalah \" + namaHari);\n    }\n}",
+        "codeExplanation": "Switch mencocokkan nilai variabel dengan setiap case. Default dijalankan jika tidak ada case yang cocok."
+      }
+    ]
+  },
+  {
+    "id": "bab5",
+    "title": "Perulangan",
+    "description": "For, while, do-while",
+    "order": 5,
+    "iconName": "loop",
+    "subMateris": [
+      {
+        "id": "bab5_sub1",
+        "title": "Perulangan For",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Perulangan for digunakan ketika kita tahu berapa kali perulangan akan dilakukan."
+          },
+          {
+            "type": "text",
+            "content": "Struktur for loop:"
+          },
+          {
+            "type": "code",
+            "content": "for (inisialisasi; kondisi; increment/decrement) {\n    // kode yang diulang\n}",
+            "language": "java"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Inisialisasi: Nilai awal variabel counter (dijalankan sekali)",
+              "Kondisi: Syarat perulangan terus berjalan",
+              "Increment/Decrement: Perubahan nilai counter setiap iterasi"
+            ]
+          }
+        ],
+        "codeExample": "public class PerulanganFor {\n    public static void main(String[] args) {\n        // Perulangan 1 sampai 5\n        System.out.println(\"Perulangan 1-5:\");\n        for (int i = 1; i <= 5; i++) {\n            System.out.println(\"Angka: \" + i);\n        }\n        \n        // Perulangan mundur\n        System.out.println(\"\\nHitung mundur:\");\n        for (int i = 5; i >= 1; i--) {\n            System.out.println(i);\n        }\n        \n        // Perulangan dengan increment 2\n        System.out.println(\"\\nBilangan genap 2-10:\");\n        for (int i = 2; i <= 10; i += 2) {\n            System.out.print(i + \" \");\n        }\n    }\n}",
+        "codeExplanation": "Variabel i biasa disebut counter. Nilainya berubah setiap iterasi sesuai dengan increment/decrement."
+      },
+      {
+        "id": "bab5_sub2",
+        "title": "Perulangan While",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Perulangan while digunakan ketika jumlah perulangan tidak diketahui, tergantung kondisi tertentu."
+          },
+          {
+            "type": "text",
+            "content": "Struktur while loop:"
+          },
+          {
+            "type": "code",
+            "content": "while (kondisi) {\n    // kode yang diulang\n}",
+            "language": "java"
+          },
+          {
+            "type": "warning",
+            "content": "Pastikan kondisi while akan menjadi false pada suatu titik, atau program akan infinite loop!"
+          }
+        ],
+        "codeExample": "public class PerulanganWhile {\n    public static void main(String[] args) {\n        // While sederhana\n        int counter = 1;\n        System.out.println(\"While sederhana:\");\n        while (counter <= 5) {\n            System.out.println(\"Counter: \" + counter);\n            counter++;  // Jangan lupa increment!\n        }\n        \n        // While untuk mencari bilangan\n        System.out.println(\"\\nMencari kelipatan 7 pertama > 50:\");\n        int angka = 1;\n        while (angka * 7 <= 50) {\n            angka++;\n        }\n        System.out.println(\"Hasilnya: \" + (angka * 7));\n    }\n}",
+        "codeExplanation": "While mengecek kondisi dulu sebelum menjalankan blok kode. Jika kondisi false di awal, blok tidak dijalankan."
+      },
+      {
+        "id": "bab5_sub3",
+        "title": "Perulangan Do-While",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Do-while mirip dengan while, tetapi blok kode dijalankan minimal sekali sebelum kondisi dicek."
+          },
+          {
+            "type": "text",
+            "content": "Struktur do-while:"
+          },
+          {
+            "type": "code",
+            "content": "do {\n    // kode yang diulang\n} while (kondisi);",
+            "language": "java"
+          },
+          {
+            "type": "note",
+            "content": "Gunakan do-while ketika kamu ingin blok kode dijalankan minimal satu kali."
+          }
+        ],
+        "codeExample": "public class PerulanganDoWhile {\n    public static void main(String[] args) {\n        // Do-while sederhana\n        int i = 1;\n        System.out.println(\"Do-while sederhana:\");\n        do {\n            System.out.println(\"i = \" + i);\n            i++;\n        } while (i <= 5);\n        \n        // Perbedaan dengan while\n        System.out.println(\"\\nPerbedaan do-while vs while:\");\n        \n        int x = 10;\n        // While - tidak akan jalan karena kondisi false\n        while (x < 5) {\n            System.out.println(\"While: \" + x);\n        }\n        \n        // Do-while - tetap jalan sekali\n        do {\n            System.out.println(\"Do-while: \" + x);\n        } while (x < 5);\n    }\n}",
+        "codeExplanation": "Do-while selalu menjalankan blok kode minimal sekali, baru mengecek kondisi untuk iterasi berikutnya."
+      }
+    ]
+  },
+  {
+    "id": "bab6",
+    "title": "Array",
+    "description": "Array satu dan multi dimensi",
+    "order": 6,
+    "iconName": "grid_view",
+    "subMateris": [
+      {
+        "id": "bab6_sub1",
+        "title": "Pengenalan Array",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Array adalah struktur data yang menyimpan kumpulan elemen dengan tipe data yang sama."
+          },
+          {
+            "type": "text",
+            "content": "Cara mendeklarasikan array:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "tipeData[] namaArray = new tipeData[ukuran];",
+              "tipeData[] namaArray = {nilai1, nilai2, nilai3};"
+            ]
+          },
+          {
+            "type": "note",
+            "content": "Index array di Java dimulai dari 0, bukan 1!"
+          },
+          {
+            "type": "warning",
+            "content": "ArrayIndexOutOfBoundsException terjadi jika mengakses index di luar batas array."
+          }
+        ],
+        "codeExample": "public class PengenalanArray {\n    public static void main(String[] args) {\n        // Cara 1: Deklarasi lalu inisialisasi\n        int[] nilai = new int[5];\n        nilai[0] = 85;\n        nilai[1] = 90;\n        nilai[2] = 78;\n        nilai[3] = 92;\n        nilai[4] = 88;\n        \n        // Cara 2: Deklarasi dan inisialisasi langsung\n        String[] nama = {\"Andi\", \"Budi\", \"Citra\", \"Deni\"};\n        \n        // Mengakses elemen array\n        System.out.println(\"Nilai index 0: \" + nilai[0]);  // 85\n        System.out.println(\"Nama index 1: \" + nama[1]);    // Budi\n        \n        // Panjang array\n        System.out.println(\"Jumlah nilai: \" + nilai.length);  // 5\n        System.out.println(\"Jumlah nama: \" + nama.length);    // 4\n    }\n}",
+        "codeExplanation": "Array menggunakan index untuk mengakses elemen. Index pertama adalah 0, terakhir adalah length-1."
+      },
+      {
+        "id": "bab6_sub2",
+        "title": "Operasi Array",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Operasi umum yang dilakukan pada array:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Traversal - Mengunjungi semua elemen",
+              "Pencarian - Mencari elemen tertentu",
+              "Pengurutan - Mengurutkan elemen",
+              "Menghitung rata-rata, max, min"
+            ]
+          }
+        ],
+        "codeExample": "public class OperasiArray {\n    public static void main(String[] args) {\n        int[] nilai = {85, 90, 78, 92, 88};\n        \n        // 1. Traversal dengan for biasa\n        System.out.println(\"Semua nilai:\");\n        for (int i = 0; i < nilai.length; i++) {\n            System.out.println(\"Nilai ke-\" + i + \": \" + nilai[i]);\n        }\n        \n        // 2. Traversal dengan for-each\n        System.out.println(\"\\nMenggunakan for-each:\");\n        for (int n : nilai) {\n            System.out.print(n + \" \");\n        }\n        \n        // 3. Mencari nilai maksimum\n        int max = nilai[0];\n        for (int n : nilai) {\n            if (n > max) {\n                max = n;\n            }\n        }\n        System.out.println(\"\\n\\nNilai maksimum: \" + max);\n        \n        // 4. Menghitung rata-rata\n        int total = 0;\n        for (int n : nilai) {\n            total += n;\n        }\n        double rataRata = (double) total / nilai.length;\n        System.out.println(\"Rata-rata: \" + rataRata);\n    }\n}",
+        "codeExplanation": "For-each lebih mudah untuk traversal, tapi for biasa diperlukan jika butuh index."
+      },
+      {
+        "id": "bab6_sub3",
+        "title": "Array Multi Dimensi",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Array multi dimensi adalah array yang elemennya berupa array lain. Yang paling umum adalah array 2 dimensi (seperti tabel)."
+          },
+          {
+            "type": "text",
+            "content": "Array 2D bisa dibayangkan sebagai:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Baris dan kolom",
+              "Matriks",
+              "Tabel data"
+            ]
+          }
+        ],
+        "codeExample": "public class ArrayMultiDimensi {\n    public static void main(String[] args) {\n        // Deklarasi array 2D\n        int[][] matriks = {\n            {1, 2, 3},\n            {4, 5, 6},\n            {7, 8, 9}\n        };\n        \n        // Mengakses elemen\n        System.out.println(\"Elemen [0][0]: \" + matriks[0][0]);  // 1\n        System.out.println(\"Elemen [1][2]: \" + matriks[1][2]);  // 6\n        \n        // Traversal array 2D\n        System.out.println(\"\\nIsi matriks:\");\n        for (int i = 0; i < matriks.length; i++) {\n            for (int j = 0; j < matriks[i].length; j++) {\n                System.out.print(matriks[i][j] + \" \");\n            }\n            System.out.println();  // Pindah baris\n        }\n        \n        // Contoh: Nilai siswa per mata pelajaran\n        String[] siswa = {\"Andi\", \"Budi\", \"Citra\"};\n        String[] mapel = {\"MTK\", \"IPA\", \"BHS\"};\n        int[][] nilaiSiswa = {\n            {85, 90, 88},   // Nilai Andi\n            {78, 82, 80},   // Nilai Budi\n            {92, 88, 95}    // Nilai Citra\n        };\n        \n        System.out.println(\"\\nNilai \" + siswa[0] + \" mata pelajaran \" + mapel[1] + \": \" + nilaiSiswa[0][1]);\n    }\n}",
+        "codeExplanation": "Array 2D diakses dengan dua index: [baris][kolom]. Nested loop digunakan untuk traversal."
+      }
+    ]
+  },
+  {
+    "id": "bab7",
+    "title": "Method",
+    "description": "Fungsi, parameter, return value",
+    "order": 7,
+    "iconName": "functions",
+    "subMateris": [
+      {
+        "id": "bab7_sub1",
+        "title": "Pengenalan Method",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Method adalah blok kode yang melakukan tugas tertentu dan dapat dipanggil berulang kali."
+          },
+          {
+            "type": "text",
+            "content": "Keuntungan menggunakan method:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Kode lebih terorganisir dan mudah dibaca",
+              "Menghindari pengulangan kode (DRY - Don't Repeat Yourself)",
+              "Lebih mudah untuk debugging",
+              "Kode dapat digunakan kembali (reusable)"
+            ]
+          },
+          {
+            "type": "text",
+            "content": "Struktur method:"
+          },
+          {
+            "type": "code",
+            "content": "modifier returnType namaMethod(parameter) {\n    // body method\n    return nilai; // jika returnType bukan void\n}",
+            "language": "java"
+          }
+        ],
+        "codeExample": "public class PengenalanMethod {\n    public static void main(String[] args) {\n        // Memanggil method tanpa parameter\n        spiertalam();\n        \n        // Memanggil method beberapa kali\n        spiertalam();\n        spiertalam();\n    }\n    \n    // Method tanpa parameter dan tanpa return\n    public static void spiertalam() {\n        System.out.println(\"=========\");\n        System.out.println(\"SELAMAT DATANG\");\n        System.out.println(\"di Sicod\");\n        System.out.println(\"=========\");\n    }\n}",
+        "codeExplanation": "Method void tidak mengembalikan nilai. Kata kunci static berarti method bisa dipanggil tanpa membuat objek."
+      },
+      {
+        "id": "bab7_sub2",
+        "title": "Method dengan Parameter",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Parameter adalah nilai yang dikirim ke method untuk diproses."
+          },
+          {
+            "type": "text",
+            "content": "Istilah penting:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Parameter - Variabel di definisi method",
+              "Argument - Nilai yang dikirim saat memanggil method"
+            ]
+          },
+          {
+            "type": "note",
+            "content": "Jumlah dan tipe argument harus sesuai dengan parameter!"
+          }
+        ],
+        "codeExample": "public class MethodParameter {\n    public static void main(String[] args) {\n        // Memanggil method dengan 1 parameter\n        sapa(\"Budi\");\n        sapa(\"Ani\");\n        \n        // Memanggil method dengan beberapa parameter\n        tampilkanBiodata(\"Citra\", 17, \"SMK Negeri 1\");\n        \n        // Method dengan parameter array\n        int[] nilaiSiswa = {85, 90, 78, 92};\n        tampilkanNilai(nilaiSiswa);\n    }\n    \n    // Method dengan 1 parameter\n    public static void sapa(String nama) {\n        System.out.println(\"Halo, \" + nama + \"!\");\n    }\n    \n    // Method dengan beberapa parameter\n    public static void tampilkanBiodata(String nama, int umur, String sekolah) {\n        System.out.println(\"\\nBiodata Siswa:\");\n        System.out.println(\"Nama: \" + nama);\n        System.out.println(\"Umur: \" + umur + \" tahun\");\n        System.out.println(\"Sekolah: \" + sekolah);\n    }\n    \n    // Method dengan parameter array\n    public static void tampilkanNilai(int[] nilai) {\n        System.out.println(\"\\nDaftar Nilai:\");\n        for (int n : nilai) {\n            System.out.print(n + \" \");\n        }\n        System.out.println();\n    }\n}",
+        "codeExplanation": "Parameter bisa berupa tipe primitif, String, array, atau objek lainnya."
+      },
+      {
+        "id": "bab7_sub3",
+        "title": "Method dengan Return Value",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Method dapat mengembalikan nilai menggunakan kata kunci return."
+          },
+          {
+            "type": "text",
+            "content": "Perbedaan void dan return:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "void - Method tidak mengembalikan nilai",
+              "return - Method mengembalikan nilai sesuai tipe data"
+            ]
+          },
+          {
+            "type": "warning",
+            "content": "Tipe data return harus sesuai dengan deklarasi method!"
+          }
+        ],
+        "codeExample": "public class MethodReturn {\n    public static void main(String[] args) {\n        // Method return nilai\n        int luasPersegi = hitungLuasPersegi(5);\n        System.out.println(\"Luas persegi: \" + luasPersegi);\n        \n        // Method return langsung digunakan\n        System.out.println(\"Luas lingkaran: \" + hitungLuasLingkaran(7));\n        \n        // Method return boolean\n        int nilai = 75;\n        if (cekLulus(nilai)) {\n            System.out.println(\"Selamat, kamu LULUS!\");\n        } else {\n            System.out.println(\"Maaf, kamu belum lulus.\");\n        }\n        \n        // Method return String\n        System.out.println(\"Grade: \" + getGrade(85));\n    }\n    \n    public static int hitungLuasPersegi(int sisi) {\n        return sisi * sisi;\n    }\n    \n    public static double hitungLuasLingkaran(double jariJari) {\n        return 3.14 * jariJari * jariJari;\n    }\n    \n    public static boolean cekLulus(int nilai) {\n        return nilai >= 70;\n    }\n    \n    public static String getGrade(int nilai) {\n        if (nilai >= 90) return \"A\";\n        else if (nilai >= 80) return \"B\";\n        else if (nilai >= 70) return \"C\";\n        else if (nilai >= 60) return \"D\";\n        else return \"E\";\n    }\n}",
+        "codeExplanation": "Return value bisa disimpan di variabel atau langsung digunakan dalam ekspresi."
+      }
+    ]
+  },
+  {
+    "id": "bab8",
+    "title": "OOP Dasar",
+    "description": "Class, object, constructor",
+    "order": 8,
+    "iconName": "category",
+    "subMateris": [
+      {
+        "id": "bab8_sub1",
+        "title": "Konsep OOP",
+        "contents": [
+          {
+            "type": "text",
+            "content": "OOP (Object-Oriented Programming) adalah paradigma pemrograman yang berbasis pada konsep objek."
+          },
+          {
+            "type": "text",
+            "content": "4 Pilar OOP:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Encapsulation - Menyembunyikan detail implementasi",
+              "Inheritance - Pewarisan sifat dari class lain",
+              "Polymorphism - Kemampuan objek berperilaku berbeda",
+              "Abstraction - Menyederhanakan kompleksitas"
+            ]
+          },
+          {
+            "type": "text",
+            "content": "Konsep dasar:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Class - Blueprint/cetakan untuk membuat objek",
+              "Object - Instance/wujud nyata dari class",
+              "Attribute - Data/properti yang dimiliki objek",
+              "Method - Perilaku/aksi yang bisa dilakukan objek"
+            ]
+          }
+        ],
+        "codeExample": "// Analogi OOP dengan dunia nyata\n\n/*\nClass: Siswa (blueprint)\nAttribute: nama, umur, kelas, nilai\nMethod: belajar(), ujian(), istirahat()\n\nObject: \n- siswa1 = Budi, 17, XII RPL 1, 85\n- siswa2 = Ani, 16, XII RPL 2, 90\n*/\n\n// Setiap siswa punya data yang sama strukturnya,\n// tapi isi datanya berbeda-beda",
+        "codeExplanation": "Class seperti cetakan kue - dari satu cetakan bisa membuat banyak kue dengan bentuk yang sama."
+      },
+      {
+        "id": "bab8_sub2",
+        "title": "Membuat Class dan Object",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Class mendefinisikan atribut dan method. Object dibuat dari class menggunakan keyword 'new'."
+          },
+          {
+            "type": "text",
+            "content": "Struktur class:"
+          },
+          {
+            "type": "code",
+            "content": "class NamaClass {\n    // Atribut (variabel)\n    tipeData namaAtribut;\n    \n    // Method (fungsi)\n    void namaMethod() {\n        // kode\n    }\n}",
+            "language": "java"
+          }
+        ],
+        "codeExample": "// File: Siswa.java\nclass Siswa {\n    // Atribut\n    String nama;\n    int umur;\n    String kelas;\n    double nilai;\n    \n    // Method\n    void tampilkanInfo() {\n        System.out.println(\"Nama: \" + nama);\n        System.out.println(\"Umur: \" + umur);\n        System.out.println(\"Kelas: \" + kelas);\n        System.out.println(\"Nilai: \" + nilai);\n    }\n    \n    void belajar(String mapel) {\n        System.out.println(nama + \" sedang belajar \" + mapel);\n    }\n}\n\n// File: Main.java\npublic class Main {\n    public static void main(String[] args) {\n        // Membuat object\n        Siswa siswa1 = new Siswa();\n        \n        // Mengisi atribut\n        siswa1.nama = \"Budi\";\n        siswa1.umur = 17;\n        siswa1.kelas = \"XII RPL 1\";\n        siswa1.nilai = 85.5;\n        \n        // Memanggil method\n        siswa1.tampilkanInfo();\n        siswa1.belajar(\"Java\");\n        \n        // Membuat object lain\n        Siswa siswa2 = new Siswa();\n        siswa2.nama = \"Ani\";\n        siswa2.umur = 16;\n        siswa2.kelas = \"XII RPL 2\";\n        siswa2.nilai = 90.0;\n        \n        System.out.println();\n        siswa2.tampilkanInfo();\n    }\n}",
+        "codeExplanation": "Setiap object memiliki copy atributnya sendiri. Perubahan pada satu object tidak mempengaruhi object lain."
+      },
+      {
+        "id": "bab8_sub3",
+        "title": "Constructor",
+        "contents": [
+          {
+            "type": "text",
+            "content": "Constructor adalah method khusus yang dipanggil otomatis saat object dibuat."
+          },
+          {
+            "type": "text",
+            "content": "Karakteristik constructor:"
+          },
+          {
+            "type": "list",
+            "content": "",
+            "items": [
+              "Nama sama dengan nama class",
+              "Tidak memiliki return type (bahkan void)",
+              "Dipanggil otomatis saat new ClassName()",
+              "Biasa digunakan untuk inisialisasi atribut"
+            ]
+          },
+          {
+            "type": "note",
+            "content": "Jika tidak membuat constructor, Java akan membuat default constructor kosong."
+          }
+        ],
+        "codeExample": "class Siswa {\n    String nama;\n    int umur;\n    String kelas;\n    \n    // Constructor tanpa parameter\n    public Siswa() {\n        System.out.println(\"Object Siswa dibuat!\");\n        nama = \"Belum diisi\";\n        umur = 0;\n        kelas = \"Belum diisi\";\n    }\n    \n    // Constructor dengan parameter\n    public Siswa(String nama, int umur, String kelas) {\n        this.nama = nama;    // this.nama = atribut, nama = parameter\n        this.umur = umur;\n        this.kelas = kelas;\n    }\n    \n    void tampilkanInfo() {\n        System.out.println(\"Nama: \" + nama);\n        System.out.println(\"Umur: \" + umur);\n        System.out.println(\"Kelas: \" + kelas);\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        // Menggunakan constructor tanpa parameter\n        Siswa siswa1 = new Siswa();\n        siswa1.tampilkanInfo();\n        \n        System.out.println();\n        \n        // Menggunakan constructor dengan parameter\n        Siswa siswa2 = new Siswa(\"Budi\", 17, \"XII RPL 1\");\n        siswa2.tampilkanInfo();\n        \n        System.out.println();\n        \n        Siswa siswa3 = new Siswa(\"Ani\", 16, \"XII RPL 2\");\n        siswa3.tampilkanInfo();\n    }\n}",
+        "codeExplanation": "Keyword 'this' merujuk pada object saat ini, digunakan untuk membedakan atribut dan parameter dengan nama sama."
+      }
+    ]
+  }
+]
